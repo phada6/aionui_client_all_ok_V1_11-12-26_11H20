@@ -1,0 +1,255 @@
+{
+  "users": [
+    {
+      "id": "user_admin_ohada",
+      "username": "OHADA",
+      "nom": "ADMIN",
+      "prenom": "OHADA",
+      "email": "ohada.save@gmail.com",
+      "passwordHash": "$2a$10$mmk5MytlSCja9Ui4JY.uguhlQdHz52j/l5IkX20gBXJ08xPgzMivm",
+      "role": "admin",
+      "status": "autorise",
+      "subscriptions": [],
+      "clientApiKeys": {},
+      "createdAt": 1796846371953
+    },
+    {
+      "id": "user_default_admin",
+      "username": "ohada.save@gmail.com",
+      "nom": "ADMIN",
+      "prenom": "E-Audit",
+      "email": "ohada.save@gmail.com",
+      "passwordHash": "$2a$10$cslVrcJewMHcWhUocGeYHO6AzgtprztikFF/1xs3nGZjNPfQYnF9.",
+      "role": "admin",
+      "status": "autorise",
+      "subscriptions": [],
+      "clientApiKeys": {},
+      "createdAt": 1796846372042
+    }
+  ],
+  "conversations": [],
+  "messages": [],
+  "customWorkflowsByUser": {
+    "user_admin_ohada": [
+      {
+        "id": "client_cmd_custom_mxgkf15g_1",
+        "sectionName": "Modélisation client",
+        "subSectionName": "Workflow client",
+        "categoryName": "Catégorie Client",
+        "etapeName": "Nouvelle étape",
+        "phaseName": "Phase X",
+        "referenceCode": "WC-01",
+        "norme": "Workflow interne client (Route 52)",
+        "processus": "Processus client",
+        "tree": {
+          "id": "root_mxgkf15g_1d",
+          "name": "Integration mode normal",
+          "value": "",
+          "kind": "root",
+          "checked": true,
+          "expanded": true,
+          "children": [
+            {
+              "id": "phase_mxgkf15g_1c",
+              "name": "Phase X",
+              "value": "",
+              "kind": "phase",
+              "checked": true,
+              "expanded": true,
+              "children": [
+                {
+                  "id": "etape_mxgkf15g_13",
+                  "name": "Nouvelle étape",
+                  "value": "Commande personnalisée client routée vers Case 52.",
+                  "kind": "etape",
+                  "checked": true,
+                  "expanded": true,
+                  "children": [
+                    {
+                      "id": "cmd_1_mxgkf15g_y",
+                      "name": "[Command]",
+                      "value": "Etape de mission",
+                      "kind": "command",
+                      "checked": true,
+                      "expanded": false,
+                      "children": []
+                    },
+                    {
+                      "id": "cmd_2_mxgkf15g_z",
+                      "name": "[Processus]",
+                      "value": "Processus client",
+                      "kind": "command",
+                      "checked": true,
+                      "expanded": false,
+                      "children": []
+                    },
+                    {
+                      "id": "cmd_3_mxgkf15g_10",
+                      "name": "[Etape de mission]",
+                      "value": "Nouvelle étape",
+                      "kind": "command",
+                      "checked": true,
+                      "expanded": false,
+                      "children": []
+                    },
+                    {
+                      "id": "cmd_4_mxgkf15g_11",
+                      "name": "[Nature de [Etape de mission]] = Workflow client",
+                      "value": "",
+                      "kind": "command",
+                      "checked": true,
+                      "expanded": false,
+                      "children": []
+                    },
+                    {
+                      "id": "cmd_5_mxgkf15g_12",
+                      "name": "[Nb de lignes]",
+                      "value": "25",
+                      "kind": "command",
+                      "checked": true,
+                      "expanded": false,
+                      "children": []
+                    },
+                    {
+                      "id": "docs_group_mxgkf15g_17",
+                      "name": "Documents joints",
+                      "value": "",
+                      "kind": "documents_group",
+                      "checked": true,
+                      "expanded": true,
+                      "children": [
+                        {
+                          "id": "doc_1_mxgkf15g_14",
+                          "name": "Document 1",
+                          "value": "",
+                          "kind": "document_item",
+                          "checked": true,
+                          "expanded": false,
+                          "attachment": null,
+                          "children": []
+                        },
+                        {
+                          "id": "doc_2_mxgkf15g_15",
+                          "name": "Document 2",
+                          "value": "",
+                          "kind": "document_item",
+                          "checked": true,
+                          "expanded": false,
+                          "attachment": null,
+                          "children": []
+                        },
+                        {
+                          "id": "doc_3_mxgkf15g_16",
+                          "name": "Document 3",
+                          "value": "",
+                          "kind": "document_item",
+                          "checked": true,
+                          "expanded": false,
+                          "attachment": null,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ex_group_mxgkf15g_1b",
+                      "name": "Exemple de reference",
+                      "value": "",
+                      "kind": "examples_group",
+                      "checked": true,
+                      "expanded": true,
+                      "children": [
+                        {
+                          "id": "ex_1_mxgkf15g_18",
+                          "name": "Exemple de reference 1",
+                          "value": "",
+                          "kind": "example_item",
+                          "checked": true,
+                          "expanded": false,
+                          "attachment": null,
+                          "children": []
+                        },
+                        {
+                          "id": "ex_2_mxgkf15g_19",
+                          "name": "Exemple de reference 2",
+                          "value": "",
+                          "kind": "example_item",
+                          "checked": true,
+                          "expanded": false,
+                          "attachment": null,
+                          "children": []
+                        },
+                        {
+                          "id": "ex_3_mxgkf15g_1a",
+                          "name": "Exemple de reference 3",
+                          "value": "",
+                          "kind": "example_item",
+                          "checked": true,
+                          "expanded": false,
+                          "attachment": null,
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "updatedAt": 1796847214260,
+        "applied": true
+      }
+    ]
+  },
+  "sequentialWorkflowsByUser": {},
+  "missionShares": [
+    {
+      "id": "share_1796862784765_825475c4",
+      "shareToken": "-XkmIDyd0VWf9-KMgGa2AYYAcMkxgTpu",
+      "ownerUserId": "user_admin_ohada",
+      "ownerDisplayName": "OHADA ADMIN",
+      "conversationId": "conv_1796862784737_ro8ad",
+      "title": "Revue Smoke Test",
+      "allowComments": true,
+      "isActive": false,
+      "createdAt": 1796862784765,
+      "updatedAt": 1796862785221,
+      "comments": [
+        {
+          "id": "cmt_1796862785184_07e56ed1",
+          "shareId": "share_1796862784765_825475c4",
+          "authorName": "Manager Test",
+          "authorRole": "reviewer",
+          "content": "Validation ok",
+          "createdAt": 1796862785184
+        }
+      ]
+    },
+    {
+      "id": "share_1796983959541_c4c6138e",
+      "shareToken": "wXjYIqWIxU5xp5P6u17ciu4V10Au4nrQ",
+      "ownerUserId": "user_admin_ohada",
+      "ownerDisplayName": "OHADA ADMIN",
+      "conversationId": "conv_1796983959508_0bg4g",
+      "title": "Revue Live Vérifiée",
+      "allowComments": true,
+      "isActive": false,
+      "createdAt": 1796983959541,
+      "updatedAt": 1796983959613,
+      "comments": [
+        {
+          "id": "cmt_1796983959588_7b64438a",
+          "shareId": "share_1796983959541_c4c6138e",
+          "authorName": "Manager",
+          "authorRole": "reviewer",
+          "content": "Bien reçu !",
+          "createdAt": 1796983959588
+        }
+      ]
+    }
+  ],
+  "sharedFolders": [],
+  "settings": {
+    "registrationMode": "cas1"
+  }
+}
